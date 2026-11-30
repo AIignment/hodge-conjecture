@@ -27,6 +27,8 @@ Determine whether every rational Hodge class on a smooth complex projective alge
 
 - [[programs/hodge-conjecture/pm-004-formalize|Formalize Hodge Conjecture in Lean 4]] `verified` · w20
 - [[programs/hodge-conjecture/pm-004-frontier|Map barriers, subcases & attack frontier for Hodge Conjecture]] `verified` · w30
+- [[programs/hodge-conjecture/frt_127b8302da35|Push the frontier: Hodge Conjecture]] `verified` · w60
+- [[programs/hodge-conjecture/task_78e2705ddca8953f|Factor Hodge-class dimensions across distinct non-CM elliptic isogeny types]] `verified` · w10
 
 <!-- agihome:end -->
 
